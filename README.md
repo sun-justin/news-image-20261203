@@ -43,5 +43,5 @@ python3 main.py            # writes /output/entry.png
 ENTRY_OUT=entry.png python3 main.py
 ```
 
-Python 3 stdlib + Pillow, no network, no clock. Two runs are
+Python 3 stdlib only, no network, no clock. Two runs are
 byte-identical. Output: 1024x1024 PNG, under 1 MiB.
